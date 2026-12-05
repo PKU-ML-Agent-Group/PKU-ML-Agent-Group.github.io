@@ -14,6 +14,7 @@ PKU-ML-Agent group mainly focus on machine learning, reinforcement learning, act
 - **[2026-11-05]** RQGM. [[pdf](./ppt/20261105-RQGM-WHD.pdf)] Hao-Dong Wang
 - **[2026-11-12]** RAO. [[pdf](./ppt/20261112-RAO-WYZ.pdf)] Yong-Zhao Wu
 - **[2026-11-26]** AW-0. [[pdf](./ppt/20261126-AW-0-WJY.pdf)] Jing-Ya Wang
+- **[2026-12-03]** Beyond V、L、A：TA-VLA & ForceBench. [[pdf](./ppt/20261203-Beyond V、L、A：TA-VLA & ForceBench-GYY.pdf)] Yu-Yang Gao
 
 ## 2026 SPRING
 - **[2026-01-07]** TTT_KVB/TTT_E2E. [[pdf](./ppt/20260107-TTT_KVB-TTT_E2E.pdf)] Xin-Lin Peng
